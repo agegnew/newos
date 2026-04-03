@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "web-db": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://app_user:3b47a4915ffe3bba9ffcfae69d70d13f@localhost:10008/web"]
+    }
+  }
+}
